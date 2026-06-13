@@ -1,0 +1,19 @@
+package com.example.hospital.enums;
+
+public enum Especialidad {
+    MEDICINA_GENERAL,
+    PEDIATRIA,
+    CARDIOLOGIA,
+    DERMATOLOGIA,
+    NEUROLOGIA,
+    GINECOLOGIA,
+    PSIQUIATRIA,
+    TRAUMATOLOGIA,
+    ONCOLOGIA,
+    OTORRINOLARINGOLOGIA,
+    OFTALMOLOGIA,
+    ENDOCRINOLOGIA,
+    NEFROLOGIA,
+    REUMATOLOGIA,
+    UROLOGIA
+}

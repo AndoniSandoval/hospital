@@ -1,5 +1,8 @@
 package com.example.hospital.entities;
 
+import com.example.hospital.enums.Disponibilidad;
+import com.example.hospital.enums.Especialidad;
+import com.example.hospital.enums.EstadoRegistro;
 import jakarta.persistence.*;
 import lombok.*;
 
@@ -9,7 +12,7 @@ import lombok.*;
 @AllArgsConstructor
 @Getter @Setter
 @Table(name = "MEDICOS")
-public class Medicos {
+public class Medico {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "ID_MEDICO")
@@ -30,19 +33,21 @@ public class Medicos {
     @Column(name = "EMAIL", length = 100, nullable = false)
     private  String email;
 
-    @Column(name = "TELEFONO",length = 20, nullable = false)
-    private  String telefono;
+    @Column(name = "TELEFONO", length = 10, nullable = false)
+    private String telefono;
 
     @Column(name = "CEDULA_PROFESIONAL",length = 12, nullable = false)
     private  String cedulaProfesional;
 
-    @Column(name = "ESPECIALIDAD",length = 30, nullable = false)
-    private  String especialidad;
+    @Enumerated(EnumType.STRING)
+    @Column(name = "ESPECIALIDAD", length = 30, nullable = false)
+    private Especialidad especialidad;
 
-    @Column(name = "DISPONIBILIDAD",length = 30, nullable = false)
-    private  String disponibilidad;
+    @Enumerated(EnumType.STRING)
+    @Column(name = "DISPONIBILIDAD", length = 30, nullable = false)
+    private Disponibilidad disponibilidad;
 
-    @Column(name = "ESTADO_REGISTRO",length = 30, nullable = false)
-    private  String estadoRegistro;
-
+    @Enumerated(EnumType.STRING)
+    @Column(name = "ESTADO_REGISTRO", length = 30, nullable = false)
+    private EstadoRegistro estadoRegistro;
 }
